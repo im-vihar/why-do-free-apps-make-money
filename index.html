@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Why do free apps make money?</title>
+    <meta
+      name="description"
+      content="You paid $0. The app still made money from you today. Here's how that works."
+    />
+    <link rel="icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4b8.svg" type="image/svg+xml" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-text">
+        <h1>You paid $0. The app made money from you today.</h1>
+        <p class="byline">by <a href="https://www.vihar.cc">Vihar Modugula</a></p>
+        <p class="lede">
+          You open a free app, scroll for a bit, and close it. No card, no subscription,
+          nothing. But somewhere in there, a company made money off you.
+        </p>
+        <p>So where did it come from? Five minutes and you'll know. You might not like it.</p>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1 -->
+      <section class="level" id="auction" aria-labelledby="h-auction">
+        <h2 id="h-auction"><span class="num">1.</span> An auction for your eyeballs</h2>
+        <p>
+          Every time an ad loads, there's an auction. Advertisers bid to show you their ad,
+          and it's over in about 100 milliseconds, before the page even finishes loading.
+          Highest bid wins, the app gets a cut, you see the ad. This happens
+          <a href="https://blog.google/products/admanager/the-speed-of-the-open-auction/">billions of
+          times a day</a>.
+        </p>
+        <p>
+          Here's a simplified version. Hit "Load page" and watch advertisers fight over one
+          ad slot.
+        </p>
+        <div class="toy toy-wide" id="toy-auction"></div>
+        <p>
+          The app isn't selling a product here. It's selling a slot in front of your face. And the more
+          it knows about you, the more that access is worth, because advertisers pay extra to
+          reach the right person. Google's ad exchange runs these auctions in
+          <a href="https://ai.googleblog.com/2014/08/doing-more-with-less-being-green-in.html">under
+          100ms</a>, millions of advertisers bidding on billions of slots.
+        </p>
+      </section>
+
+      <!-- 2 -->
+      <section class="level" id="datapoints" aria-labelledby="h-datapoints">
+        <h2 id="h-datapoints"><span class="num">2.</span> What they know about you</h2>
+        <p>
+          An anonymous user is worth almost nothing. Nobody knows who they're advertising to.
+          But each data point makes the targeting better, so the bids go up. A
+          <a href="https://www.ft.com/content/f1590694-fe68-11e8-aebf-99e208d3e521">Financial Times
+          investigation</a> found a few extra data signals can multiply an ad's price by 2-10x.
+        </p>
+        <p>Toggle the data points and watch the price.</p>
+        <div class="toy toy-wide" id="toy-datapoints"></div>
+        <p>
+          Data brokers like <a href="https://themarkup.org/privacy/2021/04/01/the-little-known-data-broker-industry-is-spending-big-bucks-lobbying-congress">Acxiom
+          and Oracle Data Cloud</a> collect these profiles and sell them on. One person's
+          profile goes for
+          <a href="https://www.webfx.com/blog/marketing/much-data-worth/">fractions of a cent to
+          a few dollars</a>, depending on how specific it is.
+        </p>
+      </section>
+
+      <!-- 3 -->
+      <section class="level" id="darkpatterns" aria-labelledby="h-darkpatterns">
+        <h2 id="h-darkpatterns"><span class="num">3.</span> Dark patterns: traps by design</h2>
+        <p>
+          Ads aren't the only trick. Apps also use
+          <a href="https://www.deceptive.design/">dark patterns</a>, interface tricks built to
+          make you do things you didn't mean to. The FTC has
+          <a href="https://www.ftc.gov/reports/bringing-dark-patterns-light">investigated companies</a>
+          for trapping people in subscriptions this way.
+        </p>
+        <p>Try cancelling the free trial. Go on. See how hard the app fights you.</p>
+        <div class="toy" id="toy-darkpatterns"></div>
+        <p>
+          A <a href="https://arxiv.org/abs/1907.07032">Princeton study</a> found dark patterns on
+          over 11,000 shopping websites. The free trial trap is one of the most common ones.
+          One click to sign up, a maze to cancel. The
+          <a href="https://www.ftc.gov/legal-library/browse/cases-proceedings/1923209/fortnite-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations">FTC
+          fined Epic Games $245 million</a> partly for tricks like this aimed at kids.
+        </p>
+      </section>
+
+      <!-- 4 -->
+      <section class="level" id="calculator" aria-labelledby="h-calculator">
+        <h2 id="h-calculator"><span class="num">4.</span> Your data price tag</h2>
+        <p>
+          So what's the actual number? It depends on how many apps you use, how much you
+          share, and how long you're on them.
+          <a href="https://www.security.org/resources/data-tech-companies-have/">Security.org
+          estimates</a> the average American's data brings in $600-$1,000 a year for tech
+          companies. Meta's
+          <a href="https://investor.fb.com/investor-events/event-details/2024/Meta-Platforms-Inc-Q4-2023-Earnings/default.aspx">2023
+          earnings report</a> put average revenue per user (ARPU) at about $68 a year in North
+          America, just from ads.
+        </p>
+        <p>Move the sliders for a rough estimate of your own number.</p>
+        <div class="toy toy-wide" id="toy-calculator"></div>
+      </section>
+
+      <!-- closing -->
+      <section class="takeaway" aria-labelledby="h-take">
+        <h2 id="h-take">Nothing is free</h2>
+        <p>
+          Every free app has a business model. For most of them, that model is <strong>you</strong>.
+          They auction your attention, sell your data, and design the app to get more of both
+          out of you. None of it's secret, either.
+          It's in the earnings reports, and in the privacy policies nobody reads.
+        </p>
+        <p>
+          Some free apps are fine, paid tiers and donations exist. The ad-funded ones are the
+          problem. But if it costs nothing and runs ads, the maths is simple.
+          They profit because they know enough about you to sell access to your attention.
+        </p>
+        <p>
+          Next time you download something free, check what it asks for. Location, contacts,
+          microphone. Ask yourself why a flashlight needs those.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Everything here runs in your browser. Nothing is collected, and no network requests
+        happen after the page loads.
+      </p>
+      <p>
+        made by <a href="https://vihar.cc">Vihar Modugula</a>. Made for
+        <a href="https://explorables.hackclub.com/">Hack Club Explorables</a>.
+      </p>
+      <h2 class="sources-h">Sources</h2>
+      <ul class="sources">
+        <li>
+          <a href="https://blog.google/products/admanager/the-speed-of-the-open-auction/">Google Ad Manager</a>:
+          real-time bidding happens in under 100ms, billions of times a day.
+        </li>
+        <li>
+          <a href="https://www.ft.com/content/f1590694-fe68-11e8-aebf-99e208d3e521">Financial Times</a>:
+          how personal data multiplies the value of an ad impression.
+        </li>
+        <li>
+          <a href="https://themarkup.org/privacy/2021/04/01/the-little-known-data-broker-industry-is-spending-big-bucks-lobbying-congress">The Markup</a>:
+          the data broker industry, and how big it is.
+        </li>
+        <li>
+          <a href="https://www.deceptive.design/">Deceptive Design</a>:
+          Harry Brignull's catalog of dark pattern types.
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/1907.07032">Mathur et al. (Princeton, 2019)</a>:
+          dark patterns found on 11,000+ shopping sites.
+        </li>
+        <li>
+          <a href="https://www.ftc.gov/reports/bringing-dark-patterns-light">FTC</a>:
+          "Bringing Dark Patterns to Light", their report on deceptive design.
+        </li>
+        <li>
+          <a href="https://www.ftc.gov/legal-library/browse/cases-proceedings/1923209/fortnite-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations">FTC v. Epic Games</a>:
+          $245 million settlement over dark patterns targeting kids.
+        </li>
+        <li>
+          <a href="https://investor.fb.com/investor-events/event-details/2024/Meta-Platforms-Inc-Q4-2023-Earnings/default.aspx">Meta Q4 2023 Earnings</a>:
+          average revenue per user of about $68 a year in North America.
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
